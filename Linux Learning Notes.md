@@ -1589,4 +1589,4 @@ cd D[Tab][Tab]      # shows: Desktop/ Documents/ Downloads/
 
 ---
 
-*Happy Learning Rishabh! You're becoming a Linux Pro! 🔥💪*
+*Happy Learning*
